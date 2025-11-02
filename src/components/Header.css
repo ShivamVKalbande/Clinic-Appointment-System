@@ -1,0 +1,22 @@
+.custom-header {
+  background: #ffffff;
+  font-size: 14px;
+}
+
+.small-icon {
+  font-size: 18px;
+  color: #696969;
+  cursor: pointer;
+}
+
+.small-icon:hover {
+  color: #6c63ff;
+}
+
+.icon-badge {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  font-size: 10px;
+  padding: 2px 5px;
+}
